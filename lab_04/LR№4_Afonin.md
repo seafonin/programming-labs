@@ -18,8 +18,8 @@ git --version
 ### Шаг 2. Конфигурация профиля пользователя
 Выполнена глобальная привязка учетных данных автора для автоматического логирования создаваемых коммитов:
 ```bash
-git config --global user.name "Афонин С.А."
-git config --global user.email "seafonin@example.com"
+git config --global user.name "seafonin"
+git config --global user.email "seafonin@gmail.com"
 ```
 
 ### Шаг 3. Инициализация и фиксация изменений
